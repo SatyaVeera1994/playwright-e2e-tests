@@ -1,4 +1,8 @@
-# Playwright VS Code Extension, Codegen & `page.pause()` — Telugu Tutorial
+# Playwright VS Code Extension, Codegen & `page.pause()` — 
+“I use Playwright Codegen to record browser interactions and generate automation code with locators and actions. 
+I review the generated code and add appropriate assertions. 
+When debugging a test, I use `page.pause()` to stop execution and inspect elements through the Playwright Inspector.
+ These tools help me develop and debug tests more efficiently.”
 
 ఈ మూడు features Playwright SDET interviews‌లో చాలా ముఖ్యమైనవి. ఒక్కొక్కటి simple Telugu + English examples‌తో చూద్దాం.
 

@@ -2,30 +2,70 @@
 
 Page Object Model is a design pattern where each web page is created as a separate class. The page class contains locators and reusable methods. Test cases call these methods instead of directly using locators. This improves readability, reusability, and maintenance. If a locator changes, I update it only in the page class, making the framework easy to maintain
 
-Answer:
-typescript
-// pages/LoginPage.ts
-export class LoginPage {
-constructor(private page: Page) {}
+import { Locator, Page } from "@playwright/test";
 
-private usernameInput = () => this.page.getByLabel('Username');
-private passwordInput = () => this.page.getByLabel('Password');
-private loginButton = () => this.page.getByRole('button', { name: 'Login' });
+export class LoginPortalDashboard {
+readonly page: Page;
 
-async login(username: string, password: string) {
-await this.usernameInput().fill(username);
-await this.passwordInput().fill(password);
-await this.loginButton().click();
+readonly emailLocator: Locator;
+readonly passwordLocator: Locator;
+readonly signInButtonLocator: Locator;
+readonly homeLocator: Locator;
+
+constructor(page: Page) {
+this.page = page;
+
+    this.emailLocator = page.getByLabel("Enter your email");
+
+    this.passwordLocator = page.getByLabel("Enter your password");
+
+    this.signInButtonLocator = page.getByRole("button", {
+      name: "SIGN IN",
+    });
+
+    this.homeLocator = page.getByRole("link", {
+      name: "Home",
+    });
+
+}
+
+async enterEmail(email: string) {
+await this.emailLocator.fill(email);
+}
+
+async enterPassword(password: string) {
+await this.passwordLocator.fill(password);
+}
+
+async clickSignIn() {
+await this.signInButtonLocator.click();
+}
+
+async login(email: string, password: string) {
+await this.enterEmail(email);
+await this.enterPassword(password);
+await this.clickSignIn();
+}
+
+async clickHome() {
+await this.homeLocator.click();
 }
 }
+Test file
 
-async goto() {
-await this.page.goto('/login');
-}
+import { test, expect } from "@playwright/test";
+import { LoginPortalDashboard } from "./LoginPortalDashboard";
 
-// test file
-test('login test', async ({ page }) => {
-const loginPage = new LoginPage(page);
-await loginPage.goto();
-await loginPage.login('user@example.com', 'password123');
+test("Login Portal", async ({ page }) => {
+
+const loginPage = new LoginPortalDashboard(page);
+
+await page.goto("https://example.com/login");
+
+await loginPage.login(
+"test@example.com",
+"Password123"
+);
+
+await expect(loginPage.homeLocator).toBeVisible();
 });

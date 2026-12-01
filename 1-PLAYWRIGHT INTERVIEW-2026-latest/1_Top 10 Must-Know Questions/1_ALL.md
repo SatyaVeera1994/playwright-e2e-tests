@@ -332,7 +332,15 @@ storageState: "./LoginAuth.json",
 
 ## Q8. What is the difference between Browser, Context, and Page?
 
-Browser is the running browser instance. BrowserContext provides an isolated session with separate cookies and local storage. Page represents a single tab inside a context. Playwright reuses the browser while keeping test sessions isolated.
+Browser is the actual browser instance.
+
+BrowserContext is an isolated session with separate cookies and local storage like an Incognito window.
+
+Page is a browser tab where we perform actions.
+
+One browser can contain multiple contexts, and one context can contain multiple pages.
+
+This helps us test multiple users with separate sessions.
 
 ## Q9. What are the different timeout types in Playwright, and how are they configured?
 
