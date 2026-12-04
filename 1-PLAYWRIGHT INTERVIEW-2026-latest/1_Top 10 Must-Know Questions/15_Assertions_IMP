@@ -4,6 +4,16 @@ Excellent! 👏 Now we'll start **Playwright Assertions**, one of the **Top 5 In
 
 # ⭐⭐⭐⭐⭐ Q1. What are Assertions in Playwright?
 
+> Assertions are used to verify that the actual application behavior matches the expected result. They determine whether a test passes or fails.
+
+# ⭐⭐⭐⭐⭐ Q2. Why do we use Assertions?
+
+> Assertions verify that the application behaves as expected after performing an action.
+
+# ⭐⭐⭐⭐⭐ Q3. What are Web-First Assertions?
+
+> Web-First Assertions automatically wait until the expected condition becomes true before failing the test
+
 ## 👨‍💼 Interview Question
 
 **What are Assertions?**
@@ -70,6 +80,8 @@ Login అయిన తర్వాత **"Get Quotes"** button కనిపిస
 
 # ⭐⭐⭐⭐⭐ Q2. Why do we use Assertions?
 
+Assertions verify that the application behaves as expected after performing an action.
+
 ## 👨‍💼 Interview Question
 
 **Why are Assertions important?**
@@ -112,6 +124,8 @@ Assertion
 
 # ⭐⭐⭐⭐⭐ Q3. What are Web-First Assertions?
 
+> Web-First Assertions automatically wait until the expected condition becomes true before failing the test
+
 ## 👨‍💼 Interview Question
 
 **What are Web-First Assertions?**
@@ -149,6 +163,18 @@ Visible అయిన తర్వాత Pass అవుతుంది.
 ---
 
 # ⭐⭐⭐⭐⭐ Q4. Most Important Assertions
+
+> I frequently use `toBeVisible()`, `toHaveText()`, `toHaveURL()`, `toHaveTitle()`, `toBeEnabled()`, and `toHaveCount()`.
+
+```typescript
+await expect(page.getByText("Login")).toBeVisible();
+await expect(page.locator("h1")).toHaveText("Dashboard");
+await expect(page).toHaveURL(/dashboard/);
+await expect(page).toHaveTitle(/Dashboard/);
+await expect(button).toBeEnabled();
+await expect(button).toBeDisabled();
+await expect(page.locator(".card")).toHaveCount(5);
+```
 
 ## 1. `toBeVisible()`
 

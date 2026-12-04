@@ -1,5 +1,61 @@
 https://chatgpt.com/c/6adb9090-1180-83e8-aafc-9629c2f18918
- Hi, I'm Satya. I'm a QA Engineer with over 4 years of experience in manual and automation testing.
+
+## **1. Self Introduction – Bullet Points**
+
+- Hi, I'm Satya.
+- I'm a QA Engineer with over **5 years of experience** in Manual and Automation Testing.
+- I have hands-on experience in **UI automation using Playwright with TypeScript**.
+- I have experience in **API testing using Postman**.
+- I also have experience in backend validation and performance testing.
+- Currently, I'm working in the **Media and OTT domain**.
+- My project mainly involves DRM systems such as **KMS, LMS, and Widevine**.
+- I validate API endpoints, request and response payloads, HTTP status codes, and negative scenarios.
+- I work on UI automation, reusable test scripts, and test execution.
+- I also have experience with AWS services and CI/CD integration.
+- My main strengths are understanding application requirements, identifying defects, and improving test coverage through automation.
+- I'm looking for an opportunity where I can use my Playwright automation skills, contribute to the team, and grow further as an SDET.
+
+## **2. Project Modules & Responsibilities – Bullet Points**
+
+**Modules I have worked on:**
+
+- Packager Access
+- Track Overrides
+- Policy Overrides
+- Widevine Credentials
+- DRM Status and Diagnostics
+
+**UI Automation using Playwright with TypeScript:**
+
+- Automated CRUD operations (Create, Read, Update, Delete).
+- Automated adding new records.
+- Automated editing existing records.
+- Automated deleting records.
+- Automated viewing and validating records.
+- Created reusable automation scripts.
+- Used the Page Object Model (POM) approach for better maintainability.
+- Executed test cases and validated application functionality.
+
+**API Testing:**
+
+- Validated API endpoints.
+- Verified request and response payloads.
+- Validated HTTP status codes.
+- Tested positive and negative scenarios.
+- Used Postman for API testing.
+
+**Backend Validation:**
+
+- Validated backend data using AWS services.
+- Worked with DynamoDB and S3.
+- Verified data consistency between UI, API, and backend.
+
+**CI/CD:**
+
+- Worked with Jenkins for automation execution.
+- Familiar with CI/CD integration and test execution.
+
+Hi, I'm Satya. I'm a QA Engineer with over 4 years of experience in manual and automation testing.
 
 I have hands-on experience in UI automation using Playwright with TypeScript and API testing using Postman. I also have experience in backend validation and performance testing.
 
