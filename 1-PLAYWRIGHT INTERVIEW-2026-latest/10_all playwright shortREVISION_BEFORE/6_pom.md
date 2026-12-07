@@ -6,6 +6,7 @@ import { Locator, Page } from "@playwright/test";
 
 export class LoginPortalDashboard {
 readonly page: Page;
+readonly page: Page;
 
 readonly emailLocator: Locator;
 readonly passwordLocator: Locator;
