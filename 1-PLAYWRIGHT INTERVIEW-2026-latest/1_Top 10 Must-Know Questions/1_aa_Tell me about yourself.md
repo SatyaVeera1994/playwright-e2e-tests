@@ -1,6 +1,6 @@
 https://chatgpt.com/c/6adb9090-1180-83e8-aafc-9629c2f18918
 
-## **1. Self Introduction – Bullet Points**
+## 1. Self Introduction – Bullet Points\*\*
 
 - Hi, I'm Satya.
 - I'm a QA Engineer with over **5 years of experience** in Manual and Automation Testing.
@@ -15,9 +15,7 @@ https://chatgpt.com/c/6adb9090-1180-83e8-aafc-9629c2f18918
 - My main strengths are understanding application requirements, identifying defects, and improving test coverage through automation.
 - I'm looking for an opportunity where I can use my Playwright automation skills, contribute to the team, and grow further as an SDET.
 
-## **2. Project Modules & Responsibilities – Bullet Points**
-
-**Modules I have worked on:**
+## Modules I have worked on:
 
 - Packager Access
 - Track Overrides
