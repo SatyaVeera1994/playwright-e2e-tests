@@ -154,7 +154,7 @@ Real-time example: Application లో API request fail అయినా లేద
 
 # Q8. How do you run Playwright tests in parallel?
 
-We can run Playwright tests in parallel by configuring the number of workers in the Playwright configuration file. For example, workers: 4 allows Playwright to execute multiple tests simultaneously using four workers. This helps reduce execution time.
+Playwright to execute multiple tests simultaneously using worker processes by default. We can control the number of workers using the workers option in the configuration file or the --workers command-line option. Parallel execution can reduce test execution time, provided the tests are independent. This helps reduce execution time.
 
 # Q10. What is Sharding in Playwright?
 
@@ -226,7 +226,7 @@ Explanation:
 # Q3. What are Playwright Fixtures and why are they better than beforeEach()?
 
 Playwright fixtures provide reusable setup and dependencies to tests. Playwright has built-in fixtures like page, context, and request, and we can create custom fixtures using base.extend(). Fixtures are useful for common setup such as authentication, page objects, and API clients. They also support different scopes like test and worker.
-For UI testing, common built-in fixtures are:
+
 page
 context
 browser

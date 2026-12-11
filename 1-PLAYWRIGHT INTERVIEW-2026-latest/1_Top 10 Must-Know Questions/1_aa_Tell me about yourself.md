@@ -12,8 +12,10 @@ https://chatgpt.com/c/6adb9090-1180-83e8-aafc-9629c2f18918
 - I validate API endpoints, request and response payloads, HTTP status codes, and negative scenarios.
 - I work on UI automation, reusable test scripts, and test execution.
 - I also have experience with AWS services and CI/CD integration.
-- My main strengths are understanding application requirements, identifying defects, and improving test coverage through automation.
-- I'm looking for an opportunity where I can use my Playwright automation skills, contribute to the team, and grow further as an SDET.
+- My main strengths are understanding application requirements, identifying defects,
+  and improving test coverage through automation.
+- I'm looking for an opportunity where I can use my Playwright automation skills,
+  contribute to the team, and grow further as an SDET.
 
 ## Modules I have worked on:
 
